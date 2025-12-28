@@ -1,0 +1,54 @@
+# Backend-specific gitignore
+
+# Environment variables (SECURITY CRITICAL)
+.env
+.env.*
+!.env.example
+
+# Cache directories
+cache/
+latex_cache/
+*.cache
+
+# LaTeX temporary files
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.out
+*.nav
+*.snm
+*.vrb
+
+# Test files
+test_*.py
+*_test.py
+
+# Temporary directories
+temp/
+tmp/
+.temp/
+
+# Log files
+*.log
+logs/
+
+# FastAPI/Uvicorn logs
+access.log
+error.log
+
+# Model cache
+models/
+.transformers_cache/
+
+# Jupyter notebooks (if any)
+*.ipynb
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
